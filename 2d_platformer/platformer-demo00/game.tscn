@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bxhoxcfpmux4g"]
+
+[ext_resource type="Texture2D" uid="uid://d3usmc6xqxtnn" path="res://sprites/player_standing1.png" id="1_80nbo"]
+
+[node name="Node2D" type="Node2D" unique_id=1588280587]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=976577765]
+position = Vector2(511, 456)
+scale = Vector2(4, 4)
+texture = ExtResource("1_80nbo")

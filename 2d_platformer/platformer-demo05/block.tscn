@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b4bxr4q236vf6"]
+
+[ext_resource type="Texture2D" uid="uid://ccuefof78xn7f" path="res://sprites/block.png" id="1_im0tn"]
+[ext_resource type="Script" uid="uid://bgr31bmmlvlb7" path="res://block.gd" id="1_xfwl5"]
+
+[node name="Node2D" type="Node2D" unique_id=1098995390]
+script = ExtResource("1_xfwl5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=479881742]
+scale = Vector2(4, 4)
+texture = ExtResource("1_im0tn")
+centered = false

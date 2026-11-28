@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bxhoxcfpmux4g"]
+
+[ext_resource type="Texture2D" uid="uid://d3usmc6xqxtnn" path="res://sprites/player_standing1.png" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://bpnbqg4ewa5x1" path="res://player.gd" id="1_e2o6t"]
+
+[node name="Node2D" type="Node2D" unique_id=1588280587]
+script = ExtResource("1_e2o6t")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=976577765]
+scale = Vector2(4, 4)
+texture = ExtResource("1_80nbo")
+centered = false
