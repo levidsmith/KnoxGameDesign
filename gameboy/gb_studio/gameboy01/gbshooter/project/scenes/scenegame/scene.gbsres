@@ -56,7 +56,7 @@
           {
             "command": "EVENT_LAUNCH_PROJECTILE",
             "args": {
-              "__section": "projectile",
+              "__section": "source",
               "spriteSheetId": "a4c54d97-fc43-460f-a923-2e8831703e0a",
               "spriteStateId": "",
               "actorId": "$self$",

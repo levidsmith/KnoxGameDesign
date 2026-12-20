@@ -16,53 +16,6 @@
   "startScript": [],
   "updateScript": [
     {
-      "command": "EVENT_ACTOR_MOVE_TO",
-      "args": {
-        "__section": "movement",
-        "actorId": "$self$",
-        "x": {
-          "type": "number",
-          "value": 16
-        },
-        "y": {
-          "type": "number",
-          "value": 2
-        },
-        "collideWith": [
-          "walls"
-        ],
-        "lockDirection": [],
-        "moveType": "horizontal",
-        "__collapse": false,
-        "__comment": true
-      },
-      "id": "0c9b9729-ff7c-49de-9947-29e8a593638c",
-      "children": {}
-    },
-    {
-      "command": "EVENT_ACTOR_MOVE_TO",
-      "args": {
-        "__section": "movement",
-        "actorId": "$self$",
-        "x": {
-          "type": "number",
-          "value": 2
-        },
-        "y": {
-          "type": "number",
-          "value": 2
-        },
-        "collideWith": [
-          "walls"
-        ],
-        "lockDirection": [],
-        "moveType": "horizontal",
-        "__comment": true
-      },
-      "id": "abb3c6ae-1d97-40d3-9156-4d9ec12f8c20",
-      "children": {}
-    },
-    {
       "command": "EVENT_ACTOR_MOVE_RELATIVE",
       "args": {
         "__section": "movement",
